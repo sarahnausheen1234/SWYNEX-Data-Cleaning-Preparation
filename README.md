@@ -8,15 +8,13 @@ This project focuses on cleaning and preparing a dataset for data analysis as pa
 
 Objective
 
-- Identify missing values.
-- Check and remove duplicate records where necessary.
-- Handle inconsistent data.
-- Prepare a clean dataset for further analysis.
-
+Identify missing values.
+Check and remove duplicate records where necessary.
+Handle inconsistent data.
+Prepare a clean dataset for further analysis.
 Dataset
 
-- "cleaned_dataset.csv"
-
+"cleaned_dataset.csv"
 Project Outcome
 
 A cleaned and organized dataset ready for further data analysis.
