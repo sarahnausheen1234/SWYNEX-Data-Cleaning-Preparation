@@ -1,4 +1,4 @@
-SWYNEX Internship – Task 1
+SWYNEX Internship
 
 Data Cleaning & Preparation
 
@@ -16,9 +16,7 @@ Dataset
 
 "cleaned_dataset.csv"
 Project Outcome
-
 A cleaned and organized dataset ready for further data analysis.
-
 Internship
 
 SWYNEX Technologies
@@ -26,3 +24,4 @@ SWYNEX Technologies
 Task
 
 Task 1 – Data Cleaning & Preparation
+Task 2 - EDA and analysis
